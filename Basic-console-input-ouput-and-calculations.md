@@ -33,6 +33,7 @@ _Followed by an exit prompt_ 😄
 3. Speed is calculated (a floating point value)
 4. Speed is rounded to 4 places and output
 
+_Followed by an exit prompt_ 😄
 
 ***
 
@@ -42,5 +43,7 @@ _Followed by an exit prompt_ 😄
 2. Volumen (cubic centimetre) input taken
 3. Density is calculated (a floating point value)
 4. Density is rounded to 3 places and output
+
+_Followed by an exit prompt_ 😄
 
 ***
