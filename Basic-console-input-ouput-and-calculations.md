@@ -47,3 +47,78 @@ _Followed by an exit prompt_ 😄
 _Followed by an exit prompt_ 😄
 
 ***
+
+# Exponentiation
+[Exponentiation.py](https://github.com/ramism16/python-learning-basics/blob/master/Exponentiation.py)
+
+This program takes floating point base and exponent input, calculates and rounds off the exponentiation and displays the result to console (demonstration of Python ** operator)
+
+***
+
+# Floating point multiplication
+[Floating Point Multiplication](https://github.com/ramism16/python-learning-basics/blob/master/Floating%20Point%20multiplication.py)
+
+This program takes an integer factor and a floating point factor inputs and multiplies them. Then displays a rounded value.
+
+***
+
+# Tipper Program
+[Tipper.py](https://github.com/ramism16/python-learning-basics/blob/master/Tipper.py)
+
+This program takes a floating point price input and calculates 15% and 20% tips and displays them. It is a simulation of the tip options shown during electronic payment confirmations in, for example, payment in transport networks like Uber.
+
+***
+
+# Leap Year Finder
+## Traditional Approach
+[Leap Year Finder.py](https://github.com/ramism16/python-learning-basics/blob/master/Leap%20year%20finder.py)
+
+This program is the traditional approach to finding if the year integer input is leap year using the modulo condition (n % 400 = 0  or  n % 4 = 0).
+
+## Using Calendar module
+[Leap year Finder (using Calendar module).py](https://github.com/ramism16/python-learning-basics/blob/master/Leap%20year%20finder%20(using%20Calendar%20module).py)
+
+This program uses the Python Calendar module function isleap(year) (`from calendar import isleap`) with the input year integer to return true if the year is a leap year or false if it is not.
+
+***
+
+# Factorial
+## Traditional Approach
+[Factorial.py](https://github.com/ramism16/python-learning-basics/blob/master/Factorial.py)
+
+This program takes and validates an integer input and runs a for loop to calculate the factorial of that number and displays it.
+
+## Using Math module
+[Factorial (using Math module).py](https://github.com/ramism16/python-learning-basics/blob/master/Factorial%20(using%20Math%20module).py)
+
+This program uses the Python Math module function factorial(year) (`from math import factorial`) with the input integer and returns its factorial value.
+
+***
+
+# Car Pricing Enquiry
+[Car Pricing Enquiry.py](https://github.com/ramism16/python-learning-basics/blob/master/Car%20Pricing%20enquiry.py)
+
+This program take a floating point input that is base price of the car in USD and calculates the following charges and taxes:
+* Tax: 25%
+* Licensing Fee: 0.5%
+* Dealer Margin: 54$
+* Destination Charge: 25$
+
+These values are added to total sale price of the car and displayed.
+
+***
+
+# Standard Deviation Calculator
+### Stepwise Simplified
+[Standard Deviation Calculator (stepwise simplified).py](https://github.com/ramism16/python-learning-basics/blob/master/Standard%20Deviation%20calculator%20(stepwise%20simplified).py)
+
+This program calculates population standard deviation between 5 input integers. For simplification, there is no use of loops (hence the repetition).
+
+***
+
+# Sum Of Each Integer In A Number
+[Sum of each integer in a number.py](https://github.com/ramism16/python-learning-basics/blob/master/Sum%20of%20each%20integer%20in%20a%20number.py)
+
+This program calculates the sum of each digit in a 5-digit number. The input integer is validated and converted into a string for indexing (as done with lists). Then the string is traversed in a for loop, each digit is converted back to integer and added to the sum.
+
+***
