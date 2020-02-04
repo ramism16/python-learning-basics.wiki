@@ -135,7 +135,7 @@ _Followed by an exit prompt_ 😄
 
 ***
 
-# Sum Of Each Integer In A Number
+# Sum Of Each Digit In A Number
 [Sum of each integer in a number.py](https://github.com/ramism16/python-learning-basics/blob/master/Sum%20of%20each%20integer%20in%20a%20number.py)
 
 This program calculates the sum of each digit in a 5-digit number. The input integer is validated and converted into a string for indexing (as done with lists). Then the string is traversed in a for loop, each digit is converted back to integer and added to the sum.
